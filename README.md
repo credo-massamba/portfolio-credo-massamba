@@ -1,38 +1,38 @@
-<h1 align="center">Hi 👋, I'm Credo Massamba</h1>
+<h1 align="center">Hi, I'm Credo Massamba</h1>
 <h3 align="center">Senior Web Developer & Webmaster | Full-Stack PHP/JS | 10+ Years Experience</h3>
 
 ---
 
-## 🧑‍💻 About Me  
+## About Me  
 I am a **Senior Web Developer** with more than **10 years of experience** building websites, web platforms, digital systems, and scalable solutions for companies, startups, and NGOs.
 
-💡 **Key strengths**  
+**Key strengths**  
 - Full-Stack Web Development (PHP / JS)  
 - Web architecture, performance & security  
 - Responsive UI/UX  
 - Managing full web projects from idea → deployment  
 - Creating digital products (startups, business platforms, social networks)
 
-🌍 **Languages:**  
+**Languages:**  
 🇫🇷 French (native) · 🇬🇧 English (learning) · Lingala · Lari
 
-🎯 **Open to opportunities in Canada (Remote or Relocation)**
+**Open to opportunities in Canada (Remote or Relocation)**
 
 ---
 
-## 🚀 Skills & Technologies
+## Skills & Technologies
 
-### 🔹 **Front-End**
+### **Front-End**
 - HTML5 · CSS3 · JavaScript  
 - jQuery · AJAX  
 - Bootstrap · Responsive Design
 
-### 🔹 **Back-End**
+### **Back-End**
 - PHP · PDO  
 - API Integration  
 - Web Architecture
 
-### 🔹 **Other**
+### **Other**
 - UI/UX basics  
 - Web Security · Hosting · Maintenance  
 - Git · GitHub  
@@ -40,22 +40,22 @@ I am a **Senior Web Developer** with more than **10 years of experience** buildi
 
 ---
 
-## 🧱 Featured Projects
+## Featured Projects
 
-### 🔗 **Beryl Business Solutions**
-➡️ https://berylbusiness-solutions.com  
+### **Beryl Business Solutions**
+https://berylbusiness-solutions.com  
 Platform creation, redesign, optimization & full maintenance.
 
-### 🔗 **Made In DRC Expo**
-➡️ https://madeindrcexpo.com  
+### **Made In DRC Expo**
+https://madeindrcexpo.com  
 Complete website build + IT operations.
 
-### 🔗 **Translogifretexpo**
-➡️ https://translogifretexpo.com  
+### **Translogifretexpo**
+https://translogifretexpo.com  
 Web development & deployment.
 
-### 🔗 **OAP Social Network**
-➡️ Internal project — full web social platform (PHP/JS).
+### **OAP Social Network**
+Internal project — full web social platform (PHP/JS).
 
 ### Plus :  
 siner.com · ididrc.org · gpdbusinessacademy.org · ndania.com
